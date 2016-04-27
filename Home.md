@@ -1,1 +1,1 @@
-Welcome to the chardev wiki!
+Bu çalışmada örnek bir Linux aygıt sürücüsü üzerinde çalışılmıştır. Bu çalışmada, karakter (char) aygıtı oluşturulmuş ve bu aygıt ile oluşturulan dosyaya veri yazılmakta ve okunmaktadır.
