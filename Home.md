@@ -1,1 +1,1 @@
-Bu çalışmada örnek bir Linux aygıt sürücüsü üzerinde çalışılmıştır. Bu çalışmada, karakter (char) aygıtı oluşturulmuş ve bu aygıt ile oluşturulan dosyaya veri yazılmakta ve okunmaktadır.
+Bu çalışmada örnek bir Linux aygıt sürücüsü üzerinde çalışılmıştır. Bu çalışmada, karakter (char) aygıtı oluşturulmuş ve bu aygıt ile oluşturulan dosyaya veri yazılmakta ve okunmaktadır. Bu modül derlenip yüklendikten sonra bir karakter aygıtı dosyası oluşmakta ve bu dosyaya veri yazılıp okunabilmektedir (FIFO - Kuyruk yapısı ile).
